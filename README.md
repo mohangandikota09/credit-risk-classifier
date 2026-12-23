@@ -1,3 +1,9 @@
+#  Clean Live Demo Link
+
+🚀 **Live Demo:** [Launch CreditGuard AI on Streamlit](https://mohangandikota09-credit-risk-classifier-app-aecshc.streamlit.app/)
+
+
+
 # 🏦 CreditGuard AI — Loan Default & Credit Risk Classifier
 
 An end-to-end classical machine learning project that predicts the probability of loan default and provides explainable, per-applicant risk drivers through an interactive **Streamlit** underwriting dashboard.
